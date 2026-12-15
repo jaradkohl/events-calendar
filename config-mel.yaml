@@ -1,0 +1,57 @@
+# Settings shared by every source.
+timezone: America/New_York
+days_ahead: 90
+past_days: 0
+cache_ttl_minutes: 60
+user_agent: "events-calendar/0.1 (+local calendar aggregator)"
+respect_robots: true
+
+output:
+  json: events.json
+  html: events.html
+
+sources:
+  - name: The Aligned Collective
+    url: https://www.the-aligned-collective.com/events
+
+  - name: AltBar Bottle Shop
+    url: https://www.altbarroc.com/s/stories
+
+  - name: Yoga Love of Honeoye Falls
+    url: https://www.yogalovehf.com/classes
+
+  - name: Dryden Theatre at the George Eastman Museum
+    url: https://www.eastman.org/dryden-theatre
+    extractor: eastman
+
+  - name: The Little Theatre
+    url: https://thelittle.org/events/
+    extractor: little
+
+  - name: The Little Theatre Craft Night
+    url: https://thelittle.org/littlecraftnight/
+    extractor: little
+
+  - name: Avvino at The Mercantile (Tock)
+    url: https://www.exploretock.com/avvino?tock_source=tock&tock_medium=city_page&tock_content=carousel-Avvino
+    extractor: tock
+
+  - name: The Mercantile on Main
+    url: https://merconmain.com/events-at-the-mercantile-on-main/
+    extractor: mercantile
+
+  # Instagram shows profile bios and posts, but its robots.txt disallows
+  # automated collection and the pages require a login for full timelines.
+  # These are listed for documentation; enable them only if you have an
+  # authorized way to read the profiles.
+  - name: Ray Lau (Instagram)
+    url: https://www.instagram.com/rayjlau/
+    enabled: false
+
+  - name: Steve Furey (Instagram)
+    url: https://www.instagram.com/scubastevefurey/
+    enabled: false
+
+  - name: Reg Thomas (Instagram)
+    url: https://www.instagram.com/regthomas/
+    enabled: false

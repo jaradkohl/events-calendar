@@ -1,0 +1,15 @@
+# Settings shared by every source.
+timezone: America/New_York
+days_ahead: 90
+past_days: 0
+cache_ttl_minutes: 60
+user_agent: "events-calendar/0.1 (+local calendar aggregator)"
+respect_robots: true
+
+output:
+  json: events.json
+  html: events.html
+
+sources:
+  - name: example
+    url: https://www.example.com/events

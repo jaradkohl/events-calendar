@@ -1,0 +1,25 @@
+# Settings shared by every source.
+timezone: America/New_York
+days_ahead: 120          # how far ahead to look
+past_days: 0             # include events from the last N days (0 = today onward)
+cache_ttl_minutes: 60    # re-use downloaded pages for this long
+user_agent: "events-calendar/0.1 (+local calendar aggregator)"
+respect_robots: true
+
+output:
+  json: events.json
+  html: events.html
+
+sources:
+  - name: Example Events Page
+    url: https://example.com/events
+
+  # Optional per-source overrides:
+  # - name: Another Site
+  #   url: https://another.example/calendar
+  #   timezone: America/Los_Angeles
+  #   extractor: auto          # auto | jsonld | microdata | squarespace |
+  #                            # square_online | eastman | little | tock |
+  #                            # mercantile | schedule | heuristic
+  #   include_recurring: true
+  #   enabled: true

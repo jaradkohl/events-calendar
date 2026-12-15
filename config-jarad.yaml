@@ -1,0 +1,59 @@
+# Settings shared by every source.
+timezone: America/New_York
+days_ahead: 90
+past_days: 0
+cache_ttl_minutes: 60
+user_agent: "events-calendar/0.1 (+local calendar aggregator)"
+respect_robots: true
+
+output:
+  json: events.json
+  html: events.html
+
+sources:
+  - name: OvationTix (35843)
+    url: https://ci.ovationtix.com/35843/
+    enabled: false  # AudienceView Professional SPA; no public event API discovered
+
+  - name: Turning Stone Event Calendar
+    url: https://www.turningstone.com/entertainment/event-calendar
+
+  - name: del Lago Resort Entertainment
+    url: https://dellagoresort.com/entertainment/#upcoming-events
+
+  - name: Abilene Bar and Lounge
+    url: http://www.abilenebarandlounge.com/calendar
+
+  - name: Photo City Music Hall
+    url: https://photocitymusichall.com/events
+
+  - name: Flour City Station
+    url: https://flourcitystation.com/
+
+  - name: Water Street Music Hall
+    url: https://www.eventbrite.com/o/water-street-music-hall-27416025129
+
+  - name: Bug Jar
+    url: https://www.ticketweb.com/events/org/216803?pl=bugjar
+
+  - name: ROC on Events
+    url: https://www.rocentevents.com/events/
+
+  - name: Town Ballroom
+    url: https://townballroom.com/events/
+
+  - name: Mohawk Place (Buffalo)
+    url: https://www.buffalosmohawkplace.com/mohawk-place-events/
+    enabled: false  # site resolves to unrelated content; no parseable calendar found
+
+  - name: Rec Room Buffalo
+    url: https://recroombuffalo.com/concerts/
+
+  - name: Buffalo Iron Works
+    url: https://buffaloironworks.com/events-calendar/
+
+  - name: Syracuse Ska
+    url: https://syracuseska.com/
+
+  - name: Backwoods KRF
+    url: https://www.backwoodskrf.com/events
